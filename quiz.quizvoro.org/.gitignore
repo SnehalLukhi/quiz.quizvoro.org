@@ -1,0 +1,31 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Backup / temp files
+*.bak
+*.tmp
+*.swp
+*~
+
+# Helper scripts (local only)
+copy-pgaes.sh
